@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+uploaded_papers/
+local_index/
+examples/demo_papers/
+*.log
+.pytest_cache/
+.streamlit/
